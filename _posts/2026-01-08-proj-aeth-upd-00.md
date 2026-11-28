@@ -1,34 +1,23 @@
-+++
-date = '2026-01-08'
-draft = false
-title = 'Introducing: Project Aether'
-image = 'neweng-014.jpg'
-tags = [
-    "gamedev",
-    "video games",
-    "indie",
-]
-categories = [
-    "Dev Log",
-    "Video Games",
-    "Project Aether"
-]
-+++
-
-> <p style = color:#f3c200;><em>This website was made by a human and all articles are hand-written. I personally do not use generative AI and any use of artificial intelligence technology is not intentional. Thank you for stumbling onto my little corner of the web!</em></p>
+---
+date: 2026-01-08
+title: Project Aether - Setbacks & moving forward
+image: assets/20260108_proj-aeth-dev_0/neweng-014.jpg
+tags: [tech, gamedev, video games, coding, godot]
+categories: [Game Dev, Project Aether]
+---
 
 
 # Project Aether
 
 After wrestling with the idea of making my own video games for *many* years, I've finally decided to bite the bullet and start learning game development using the Godot engine. This project will be a love letter to the games I grew up playing, namely Kingdom Hearts, Final Fantasy, The Legend of Zelda, and Shadow of the Colossus. A 3D action-platformer following a man on his journey to the afterlife, recovering memories of his life on the way there. Combat will be very similar to Kingdom Hearts II while the narrative and visual design choices will take heavy inspiration from Fumito Ueda's games.
 
-![Wide shot of the main temple in Shadow of the Colossus.](sotc08.jpg)
+![Wide shot of the main temple in Shadow of the Colossus.](assets/20260108_proj-aeth-dev_0/sotc08.jpg)
 
 ## Narrative:
 
 Our protagonist wakes up in a foggy field full of shimmering white flowers, seemingly stretching into infinity. In the distance, they see a dog sitting and staring at them. It's their childhood dog who died years ago. The dog gets up and starts walking away, seeming to beckon you to follow them into the fog. Eventually it leads you to your hometown, but it's not really the same. It's empty and distorted, as if to be a corrupted copy. Essentially the dog would act as your spirit guide/fighting companion as you work your way through twisted versions of the player's memory, slowly unearthing clues as to how you died. Along the way you'll encounter malignant "limbo" creatures that try to devour you as well as friendly spirit NPCs that are also on their journey to the afterlife, offering occasional dialogue. The game will crescendo at the gates of eternity with a multi-stage boss fight against the deity guarding the entrance to the afterlife.
 
-![Cutscene from Final Fantasy XV with Noctis & Lunafreya](ffxv.png)
+![Cutscene from Final Fantasy XV with Noctis & Lunafreya](assets/20260108_proj-aeth-dev_0/ffxv.png)
 
 ## Timeline:
 
@@ -52,7 +41,7 @@ To keep myself accountable and generate interest around the game, I plan to star
 
 **What game engine are you using?**
 
-> *[Godot](https://godotengine.org/), primarily because it's free and open source. Aside from my propensity towards supporting FOSS (free open source software), I also appreciate how approachable the GDScript coding language is. From what I remember, it's derived from Python which is widely considered to be a very friendly beginner language. Initially, I had planned on using Unreal Engine V for this game, but as time has gone on I've come to really hate the specific *"look"* that UE games tend to have. I can already hear the comments coming that "if you're a competent developer you can modify it to look however you want," but it's also just a really heavy engine and the learning curve to *fix* those issues myself just doesn't sound very appealing, personally.*
+> *[Godot](https://godotengine.org/), primarily because it's free and open source. Aside from my propensity towards supporting FOSS (free open source software), I also appreciate how approachable the GDScript coding language is. From what I remember, it's derived from Python which is widely considered to be a very friendly beginner language. Initially, I had planned on using Unreal Engine V for this game, but as time has gone on I've come to really hate the specific "look" that UE games tend to have. I can already hear the comments coming that "if you're a competent developer you can modify it to look however you want," but it's also just a really heavy engine and the learning curve to FIX those issues myself just doesn't sound very appealing, personally.*
 
 **What is the scope of this game? How long will it be?**
 

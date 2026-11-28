@@ -1,20 +1,12 @@
-+++
-date = '2025-06-08'
-draft = 'false'
-title = 'From the Archives - Switching to Linux n Other Stuff'
-image = 'winxp_peng.jpg'
-tags = [
-    "tech",
-    "linux",
-    "florida",
-]
-categories = [
-    "personal life",
-    "tech",
-]
-+++
+---
+date: 2025-06-08
+title: Switching to Linux n Other Stuff
+image: assets/20250608_the-big-switch/winxp_peng.jpg
+tags: [tech, linux, florida]
+categories: [Tech, Personal Life]
+---
 
-<p style = color:#f3c200;><em>This website was made by a human and all articles are hand-written. I personally do not use generative AI and any use of artificial intelligence technology is not intentional. Thank you for stumbling onto my little corner of the web!</em></p>
+> This post was taken and reformatted from my original HTML/CSS website from 2024. If you'd like to see it how it looked at that point in time, feel free to view it through the Internet Archive at this [link](https://web.archive.org/web/20250201022246/https://rhyswesleyking.github.io/).
 
 ## Preface:
 

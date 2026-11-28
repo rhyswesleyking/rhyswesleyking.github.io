@@ -1,22 +1,10 @@
-+++
-date = '2026-03-18T10:54:48-04:00'
-draft = false
-title = 'Cloudy Days in the Sunshine State'
-image = 'palm.jpg'
-tags = [
-    "life",
-    "personal",
-    "change",
-    "moving",
-    "grief",
-    "change",
-]
-categories = [
-    "personal life",
-]
-+++
-
-> <p style = color:#f3c200;><em>This website was made by a human and all articles are hand-written. I personally do not use generative AI and any use of artificial intelligence technology is not intentional. Thank you for stumbling onto my little corner of the web!</em></p>
+---
+date: 2026-03-18
+title: Cloudy days in the sunshine state
+image: assets/20260318_the-sunshine-state/palm.jpg
+tags: [life, personal, change, moving, grief]
+categories: [Personal Life, Diary]
+---
 
 ## Florida
 
@@ -40,7 +28,7 @@ Job applications are going well though in the meantime--I think. My new plan is 
 
 ## Dreams of Rural Solitude
 
-![A still from the film Howl's Moving Castle (2004)](howls.jpg)
+![A still from the film Howl's Moving Castle (2004)](assets/20260318_the-sunshine-state/howls.jpg)
 
 Just to expand on what I was mentioning earlier, I have a lot of plans for how I'd want to live in the mountains of New England. The main concept I have is something where I'd be living in a symbiotic relationship with both nature and technology.
 
@@ -64,19 +52,19 @@ I'd love for my homestead to become an oasis in a noise-polluted world for frien
 
 ### Books
 
-![Giovanni's Room book cover](giovanni.jpg)
+![Giovanni's Room book cover](assets/20260318_the-sunshine-state/giovanni.jpg)
 
 James Baldwin is an author I've always heard about but never knew much about until I finally watched the 2016 documentary ***I Am Not Your Negro***, directed by Raoul Peck. It left me with a lot to think about, but also intrigued me into reading some of his work, especially as he was very openly gay in a very violent time for queer people. That said, I finally started reading [Giovanni's Room (1956)](https://en.wikipedia.org/wiki/Giovanni's_Room), and I have to say I'm really enjoying it so far. Highly recommend if you're into queer fiction, especially of the older variety.
 
 ### Films
 
-![Film poster for Tokyo Godfathers](tokyo-godfathers.jpg)
+![Film poster for Tokyo Godfathers](assets/20260318_the-sunshine-state/tokyo-godfathers.jpg)
 
 I watched Satoshi Kon's [Perfect Blue (1997)](https://en.wikipedia.org/wiki/Perfect_Blue) in college, followed by [Paprika (2006)](https://en.wikipedia.org/wiki/Paprika_(2006_film)) with a friend this past year, and I've quickly become a fan of his work. While I haven't been able to finish it so far, just down to being busy, I started watching [Tokyo Godfathers (2003)](https://en.wikipedia.org/wiki/Tokyo_Godfathers) and it might be my favorite of Kon's films so far. To be fair though, I think I've said that about each subsequent movie of his that I've had the pleasure of watching!
 
 ## Music
 
-![Broken by Silence logo from Bandcamp.](bbs.png)
+![Broken by Silence logo from Bandcamp.](assets/20260318_the-sunshine-state/bbs.png)
 
 YouTube is a constant source of addiction for me, but sometimes the algorithm throws really interesting music my way, which is very much appreciated. My lastest favorite find has been this old emo/metalcore band from Florida that released a demo EP to bandcamp, called [Broken by Silence](https://brokenbysilenceofficial.bandcamp.com/album/original-2003-demo-remastered). 
 

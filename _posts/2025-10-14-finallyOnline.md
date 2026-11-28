@@ -1,22 +1,12 @@
-+++
-date = '2025-10-14T12:08:57-04:00'
-draft = 'false'
-title = 'Finally Online!'
-image = 'IMG_6365.JPG'
-tags = [
-    "tech",
-    "webdev",
-    "html",
-    "css",
-]
-categories = [
-    "tech",
-]
-+++
+---
+date: 2025-10-14
+title: Finally Online!
+image: assets/20251014_finallyonline/IMG_6365.JPG
+tags: [tech, webdev, html, css]
+categories: [Tech, Web Development]
+---
 
-> <p style = color:#f3c200;><em>This website was made by a human and all articles are hand-written. I personally do not use generative AI and any use of artificial intelligence technology is not intentional. Thank you for stumbling onto my little corner of the web!</em></p>
-
-![Retro gif of a computer connecting to the internet]()
+![Retro gif of a computer connecting to the internet](assets/20251014_finallyonline/compu.gif)
 
 ## So that took a few weeks to actually get running haha.
 
@@ -30,4 +20,4 @@ Unrelated but it's funny that I'm using this domain I bought as a testing ground
 
 Here's a little screenshot of my current setup to spice this up a bit:
 
-![Screenshot of Rhys' MacOS setup, left side is VSCodium, right side is my localhost browser preview](https://file.garden/aNrzhKs5GzL9dO5u/screenshot10142025)
+![Screenshot of Rhys' MacOS setup, left side is VSCodium, right side is my localhost browser preview](assets/20251014_finallyonline/screenshot10142025.png)
