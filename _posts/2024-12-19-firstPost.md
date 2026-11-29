@@ -1,9 +1,9 @@
 ---
+layout: post
 title: First Post
 date: 2024-12-19
 categories: [Personal Life, Web Development]
 tags: [tech, webdev]     # TAG names should always be lowercase
-toc: true
 image: assets/2024-12-19-firstPost/blog1_pic1.jpg
 ---
 

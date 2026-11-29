@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-08-06
 title: Into the Mountains
 image: assets/20260806_into-the-mountains/train03.jpg

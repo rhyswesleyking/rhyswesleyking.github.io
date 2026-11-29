@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-10-08
 title: An Unforgettable Journey
 image: /assets/20261008_an-unforgettable-journey/avalon01.png

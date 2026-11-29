@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2025-10-14
 title: Finally Online!
 image: assets/20251014_finallyonline/IMG_6365.JPG

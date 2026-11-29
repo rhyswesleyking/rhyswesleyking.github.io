@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-05-26
 title: Celebrating one year of Linux 🐧
 image: assets/20260526_year-of-linux/asahi.jpg

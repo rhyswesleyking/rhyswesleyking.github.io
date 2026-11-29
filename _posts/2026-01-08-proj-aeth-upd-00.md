@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-01-08
 title: Project Aether - Setbacks & moving forward
 image: assets/20260108_proj-aeth-dev_0/neweng-014.jpg

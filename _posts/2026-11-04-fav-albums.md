@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-11-08
 title: Albums that changed my brain chemistry
 image: assets/2026-11-04-fav-albums/wlfgrl.jpg

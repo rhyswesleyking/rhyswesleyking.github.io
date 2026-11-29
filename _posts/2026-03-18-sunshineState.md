@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-03-18
 title: Cloudy days in the sunshine state
 image: assets/20260318_the-sunshine-state/palm.jpg

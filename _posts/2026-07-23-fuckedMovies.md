@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2026-07-23
 title: Creepy movies I like
 image: assets/20260723_fucked-up-movies-i-like/requiem.png

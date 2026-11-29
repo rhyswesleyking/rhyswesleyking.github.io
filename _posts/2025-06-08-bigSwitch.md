@@ -1,4 +1,5 @@
 ---
+layout: post
 date: 2025-06-08
 title: Switching to Linux n Other Stuff
 image: assets/20250608_the-big-switch/winxp_peng.jpg
